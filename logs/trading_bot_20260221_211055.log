@@ -1,0 +1,15 @@
+2026-02-21 21:10:55,521 - TradingBot - INFO - Logging initialized. Log file: logs/trading_bot_20260221_211055.log
+2026-02-21 21:10:55,596 - TradingBot - INFO - Symbol validation passed for ETHUSDT
+2026-02-21 21:10:55,596 - TradingBot - INFO - Side validation passed for BUY
+2026-02-21 21:10:55,597 - TradingBot - INFO - Order type validation passed for MARKET
+2026-02-21 21:10:55,597 - TradingBot - INFO - Quantity validation passed for 1.0
+2026-02-21 21:11:01,765 - TradingBot - INFO - Binance Futures Testnet client initialized successfully
+2026-02-21 21:11:02,965 - TradingBot - INFO - Successfully connected to Binance Testnet. Server time: {'serverTime': 1771688465640}
+2026-02-21 21:11:02,979 - TradingBot - INFO - OrderManager initialized
+2026-02-21 21:11:02,981 - TradingBot - INFO - Symbol validation passed for ETHUSDT
+2026-02-21 21:11:02,981 - TradingBot - INFO - Side validation passed for BUY
+2026-02-21 21:11:02,981 - TradingBot - INFO - Order type validation passed for MARKET
+2026-02-21 21:11:02,982 - TradingBot - INFO - Quantity validation passed for 1.0
+2026-02-21 21:11:02,982 - TradingBot - INFO - Attempting to place BUY MARKET order for 1.0 ETHUSDT
+2026-02-21 21:11:03,223 - TradingBot - INFO - Market order placed successfully: {'orderId': 8387400243, 'symbol': 'ETHUSDT', 'status': 'NEW', 'clientOrderId': 'edGUUpkktklPZg5JdwbuYS', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '1.000', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771688465850}
+2026-02-21 21:11:03,228 - TradingBot - INFO - Order completed successfully: {'orderId': 8387400243, 'symbol': 'ETHUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '1.000', 'executedQty': '0.000', 'price': '0.00', 'status': 'NEW', 'avgPrice': '0.00'}

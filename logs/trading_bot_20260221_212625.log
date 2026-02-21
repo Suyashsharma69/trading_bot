@@ -1,0 +1,4 @@
+2026-02-21 21:26:25,204 - TradingBot - INFO - Logging initialized. Log file: logs/trading_bot_20260221_212625.log
+2026-02-21 21:26:26,486 - TradingBot - INFO - Binance Futures Testnet client initialized successfully
+2026-02-21 21:26:27,755 - TradingBot - INFO - Successfully connected to Binance Testnet. Server time: {'serverTime': 1771689390395}
+2026-02-21 21:26:27,968 - TradingBot - INFO - Successfully retrieved account information
